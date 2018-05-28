@@ -1,1 +1,2 @@
-Welcome to the y-translation wiki!
+[资源池]()
+[已经翻译的文章]()
